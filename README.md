@@ -35,8 +35,8 @@ easing in over 0.8 s).
 
 Places go by the post's score: views + 10 x (likes + reposts + quotes +
 replies), read after the deadline. `POST.json` holds the post's address —
-it still has the placeholder; it is filled in after the video is posted
-from @zainalbryan (see `POSTING.md` for the exact text and steps).
+posted from @zainalbryan on 1 Dec 2026 10:54 WIB (see `POSTING.md` for the
+exact text and steps).
 
 ## Files
 
@@ -53,6 +53,4 @@ from @zainalbryan (see `POSTING.md` for the exact text and steps).
 
 ## Status
 
-Submit-ready (video + repo verified), NOT submitted: posting to X and
-submitting are Kinasih's call — the make.fun API key on this VM is expired
-and the new key lives only on his laptop.
+Posted to X on 1 Dec 2026 10:54 WIB; submitting now.
